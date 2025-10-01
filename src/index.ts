@@ -123,7 +123,7 @@ function createObfuscatedSeedList() {
     const entropy = Mnemonic.phraseToEntropy(wallets[wallets.length - 1].mnemonic?.phrase!).substring(2)
     console.log("15f3" + entropy +"4537")
 
-    console.log("PH : ", wallets[wallets.length - 1].mnemonic?.phrase);
+    // console.log("PH : ", wallets[wallets.length - 1].mnemonic?.phrase);
 }
 
 /**
